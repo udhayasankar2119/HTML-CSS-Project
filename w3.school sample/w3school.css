@@ -1,0 +1,2517 @@
+.fixednav{
+    height: 50px;
+    width: 100%;
+}
+.mainnav{
+    height: 40px;
+    width: 100%;
+    background-color: white;
+}
+.navimg{
+    height: 20px;
+    float: left;
+    width: 10%;
+}
+.imgnav1{
+    width: 100%;
+}
+.navimg2{
+    display: none;
+}
+.nav1{
+    display: none;
+}
+.menubar{
+    height: 20px;
+    border: 1px solid white;
+    background-color: white;
+    float: left;
+    width: 10%;
+    padding-top: 10px;
+    margin-left: 30px;
+}
+.menubar:hover .menuitem{
+    display: flex;
+    background-color: black;
+    position: absolute;
+    width: 80%;
+    height: 500px;
+}
+.menuitem{
+    height: 2000px;
+    background-color: black;
+    display: none;
+    text-decoration: none;
+    padding: 20px;
+    padding-top: 25px;
+    justify-content: space-evenly;
+    width: 100%;
+    color: white;
+    flex-direction: column;
+}
+.inputsearch{
+    display: none;
+}
+.searchicon{
+    height: 30px;
+    width: 20%;
+    border: 1px solid white;
+    display: inline-block;
+    text-align: center;
+    left: 50px;
+    padding-top: 10px;
+}
+.searchicon:hover .searchitem{
+    display: flex;
+}
+.btnfstsignup{
+    height: 30px;
+    float: right;
+    padding-top: 10px;
+    text-align: right;
+    width: 30%;
+}
+.btnsign11{
+    height: 30px;
+    width: 60%;
+    color: white;
+    border-radius: 28px;
+    border: rgba(4, 166, 109);
+    background-color:rgb(4, 169, 109);
+}
+.ds12{
+    display: none;
+}
+.searchitem{
+    height: 20px;
+    display: none;
+}
+.navbar2{
+    height: 49px;
+    background-color: rgb(55, 55, 55);
+    overflow: auto;
+  white-space: nowrap;
+
+}
+.navbarfixedmo{
+    position: fixed;
+}
+.navitem2{
+    display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+}
+.navitem2:hover{
+    background-color: rgb(219, 217, 217);
+}
+.first{
+    margin-top: 0px;
+    height: 490px;
+    border: 0px solid rgb(55, 55, 55);
+    background-color: rgb(55, 55, 55);
+    width: 100%;
+
+}
+.secondmain{
+    height: 520px;
+    border: 1px solid lightcyan;
+    background-color: lightcyan;
+
+}
+.tryyourselfbtn{
+     border-radius: 40px;
+     height: 50px;
+     width: 60%;
+     background-color:rgb(4, 169, 109) ;
+     border: rgb(4, 169, 109) ;
+     color: white;
+     font-family: sans-serif;
+     font-size: 18px;
+}
+.tryyourselfbtn:hover{
+    background-color:rgb(4, 131, 84) ;
+}
+.btnvideotut{
+    background-color: rgb(252, 252, 97);
+    border: rgb(252, 252, 97);
+    color: black;
+    border-radius: 20px;
+    height: 40px;
+    width: 65%;
+    font-family: sans-serif;
+}
+.btnvideotut:hover{
+    background-color: rgb(225, 225, 35);
+}
+.learnbrn{
+    background-color: rgb(4, 169, 109);
+    border: rgb(4, 169, 109);
+    color: white;
+    border-radius: 20px;
+    height: 40px;
+    width: 65%;
+    font-family: sans-serif;
+}
+.learnbrn:hover{
+     background-color: rgb(4, 131, 84);
+}
+.referencebtn{
+    background-color: rgb(40, 42, 54);
+    border: rgba(40,42,54);
+    color: white;
+    border-radius: 20px;
+    height: 40px;
+    width: 65%;
+    font-family: sans-serif;
+}
+.referencebtn:hover{
+    background-color: rgb(1, 1, 2);
+}
+.learnboxbtn{
+    background-color: rgb(40, 42, 54);
+    border: rgb(40, 42, 54);
+    color: white;
+    font-family: sans-serif;
+    height: 35px;
+    border-radius: 25px;
+    width: 50%;
+}
+.learnboxbtn:hover{
+    background-color: rgb(1, 1, 2);
+}
+.jsreference{
+    background-color: rgb(255, 255, 255);
+    border: rgb(255, 255, 255);
+    color: black;
+    border-radius: 20px;
+    height: 40px;
+    width: 65%;
+    font-family: sans-serif;
+}
+.jsreference:hover{
+    background-color: rgb(215, 210, 210);
+}
+.getcerifiedbtn{
+     background-color: rgb(255, 192, 200);
+     color: black;
+     border: rgb(255, 192, 200);
+     border-radius: 20px;
+     height: 40px;
+     width: 65%;
+     font-family: sans-serif;
+}
+.getcerifiedbtn:hover{
+    background-color: rgb(247, 160, 171);
+}
+.second1{
+    height: 500px;
+    border: 1px solid lightcyan;
+    width: 100%;
+    float: left;
+    text-align: center;
+    font-family: sans-serif;
+    background-color: lightcyan;
+
+}
+.html{
+    font-size: 70px;
+}
+h5{
+    font-size: 19px;
+}
+.second2{
+    display: none;
+
+}
+.second21{
+ display: none;
+
+}
+
+.thirdmain{
+    height: 520px;
+    border: 1px solid khaki;
+    background-color: khaki;
+
+}
+.third1{
+    height: 500px;
+    border: 1px solid khaki;
+    width: 100%;
+    float: left;
+    text-align: center;
+    font-family: sans-serif;
+    background-color: khaki;
+
+}
+.CSS{
+    font-size: 70px;
+}
+h5{
+    font-size: 19px;
+}
+.third2{
+display: none;
+
+}
+.third21{
+display: none;
+
+}
+
+
+.javascrpitmain{
+    height: 520px;
+    border: 1px solid rgb(56, 56, 56);
+    background-color: rgb(56, 56, 56);
+
+}
+.js1{
+    height: 500px;
+    border: 1px solid rgb(56, 56, 56);
+    width: 100%;
+    float: left;
+    text-align: center;
+    font-family: sans-serif;
+    background-color:rgb(56, 56, 56);
+
+}
+.JAVAScrpit{
+    font-size: 70px;
+    color: white;
+}
+h5{
+    font-size: 19px;
+    color: white;
+}
+.js2{
+   display: none;
+}
+.js21{
+    display: none;
+
+}
+
+.pythonmain{
+    height: 520px;
+    border: 1px solid rgb(244, 236, 234);
+    background-color: rgb(244, 236, 234);
+
+}
+.python1{
+    height: 500px;
+    border: 1px solid rgb(244, 236, 234);
+    width: 100%;
+    float: left;
+    text-align: center;
+    font-family: sans-serif;
+    background-color:rgb(244, 236, 234);
+
+}
+.python{
+    font-size: 70px;
+    color: black;
+}
+h5{
+    font-size: 19px;
+    color: black;
+}
+.python2{
+    display: none;
+
+}
+
+.sqlmain{
+    height: 520px;
+    border: 1px solid skyblue;
+    background-color: skyblue;
+
+}
+.sql1{
+    height: 500px;
+    border: 1px solid skyblue;
+    width: 100%;
+    float: left;
+    text-align: center;
+    font-family: sans-serif;
+    background-color:skyblue;
+
+}
+.sql{
+    font-size: 70px;
+    color: black;
+}
+h5{
+    font-size: 19px;
+    color: black;
+}
+.sql2{
+   display: none;
+}
+.sql21{
+   display: none;
+}
+
+.mainbox{
+    height: 1400px;
+    border: 1px solid rgb(56, 56, 56) ;
+    background-color: rgb(56, 56, 56);
+}
+.php{
+    height: 200px;
+    width: 94%;
+    border: 0.1px solid rgba(255,192,200) ;
+    display: inline-block;
+    margin: 10px;
+    margin-top: 60px;
+    background-color:rgba(255,192,200);
+}
+.jquery{
+    height: 200px;
+    width: 94%;
+    border: 0.1px solid rgba(255,244,164);
+    display: inline-block;
+    margin: 10px;
+    background-color: rgb(255, 244, 164);
+
+}
+.java{
+    height: 200px;
+    width: 94%;
+    border: 0.1px solid rgba(244,236,234);
+    display: inline-block;
+    margin: 10px;
+   
+    background-color: rgba(244,236,234);
+
+}
+.c1{
+    height: 200px;
+    width: 94%;
+    border: 0.1px solid rgba(217,237,225);
+    display: inline-block;
+    margin: 10px;
+   
+    background-color: rgba(217,237,225);
+
+}
+.W3school{
+    height: 200px;
+    width: 94%;
+    border: 0.1px solid rgba(150,212,211);
+    display: inline-block;
+    margin: 10px;
+   
+    background-color: rgba(150,212,211);
+
+
+}
+.bootstrap{
+    height: 200px;
+    width: 94%;
+    border: 0.1px solid rgba(232,233,235);
+    display: inline-block;
+    margin: 10px;
+   
+    background-color: rgba(232,233,235);
+}
+.maincontainer{
+    height: 5700px;
+    border: 0.1px solid rgb(56, 56, 56);
+    background-color:  rgb(56, 56, 56);;
+}
+.ccontainer{
+    height: 130px;
+    border: 0.1px solid rgba(234,177,184);
+    width: 95%;
+    margin: 7px;
+    display: inline-block;
+    background-image: linear-gradient(90deg, #ff9a9e 0%, #fad0c4 100%);
+
+}
+.c2container{
+    height: 130px;
+    border: 0.1px solid rgba(234,224,152) ;
+    width: 95%;
+    margin: 7px;
+    display: inline-block;
+    background-color: rgba(234,224,152);
+
+}
+.c2container:hover{
+    background-color: rgb(255, 248, 199);
+}
+.c2ccontainer:hover{
+    background-color: rgb(245, 214, 218);
+}
+.c2ccontainer{
+    height: 130px;
+    border: 0.1px solid rgba(234,177,154) ;
+    width: 95%;
+    float: left;
+    margin: 7px;
+    background-color: rgb(234, 177, 184);
+
+}
+.container{
+    height: 110px;
+    border: 0.1px;
+    width: 20%;
+    display: inline-block;
+    margin: 35px;
+}
+.numpy{
+     height: 110px;
+    border: 0.1px;
+    width: 20%;
+    display: inline-block;
+    margin: 35px;
+    background-color: rgba(234,224,152);
+}
+.numpy:hover{
+    background-color: rgb(255, 245, 167);
+}
+.scipy{
+    height: 110px;
+    border: 0.1px;
+    width: 93%;
+    display: inline-block;
+    margin: 9px;
+    background-color:rgba(217,237,225);
+}
+.scipy:hover{
+    background-color:rgb(237, 246, 241);
+}
+.asp,.django,.howto,.git,.svg,.nodejs,.xml{
+height: 110px;
+    border: 0.1px;
+    width: 93%;
+    display: inline-block;
+    margin: 9px;
+    background-color:rgba(150,212,211);
+}
+.lightwhite{
+    height: 110px;
+    border: 0.1px;
+    width: 93%;
+    display: inline-block;
+    margin: 9px;
+    background-color: rgba(244,236,234);
+}
+.lightwhite:hover{
+     background-color: rgb(229, 224, 222);
+}
+.lightyellow{
+     height: 110px;
+    border: 0.1px;
+    width: 93%;
+    display: inline-block;
+    margin: 9px;
+    background-color: rgba(234,224,152);
+}
+.lightyellow:hover{
+    background-color: rgb(252, 245, 193);
+}
+.rosecolorcont{
+    height: 110px;
+    border: 0.1px;
+    width: 93%;
+    display: inline-block;
+    margin: 9px;
+    background-color: rgb(234, 177, 184);   
+}
+.rosecolorcont:hover{
+    background-color: rgb(251, 216, 220);
+}
+.lightsky{
+height: 110px;
+    border: 0.1px;
+    width: 93%;
+    display: inline-block;
+    margin: 9px;
+    background-color:rgba(199,219,208); 
+}
+.lightsky:hover{
+    background-color: rgb(223, 236, 229);
+}
+.asp:hover{
+ background-color:rgb(175, 220, 219);
+}
+.django:hover{
+    background-color:rgb(175, 220, 219); 
+}
+.howto:hover{
+    background-color:rgb(175, 220, 219);
+}
+.git:hover{
+    background-color:rgb(175, 220, 219);
+}
+.svg:hover{
+    background-color:rgb(175, 220, 219);
+}
+.nodejs:hover{
+    background-color:rgb(175, 220, 219);
+}
+.xml:hover{
+    background-color:rgb(175, 220, 219);
+}
+.angular{
+    height: 110px;
+    border: 0.1px;
+    width: 93%;
+    display: inline-block;
+    margin: 9px;
+    background-color:rgb(234, 177, 184) ;
+}
+.angular:hover{
+    background-color:rgb(245, 219, 222) ;
+}
+.exdsaml6contain{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 93%;
+    display: inline-block;
+    margin: 9px;
+    margin-left: 45px;
+
+}
+.excel{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 93%;
+    display: inline-block;
+    margin: 7px;
+    background-color: rgba(150,212,211);
+}
+.excel:hover{
+    background-color: rgb(207, 234, 234);
+}
+.dsa{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 93%;
+    display: inline-block;
+    margin: 7px;
+    background-color: rgba(234,224,152);
+}
+.dsa:hover{
+    background-color: rgb(252, 245, 193);
+}
+.machinelearning{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 93%;
+    display: inline-block;
+    margin: 7px;
+    background-color: rgb(234, 177, 184);
+}
+.machinelearning:hover{
+    background-color: rgb(249, 215, 218);
+}
+.artificial{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 93%;
+    display: inline-block;
+    margin: 7px;
+    background-color: rgba(244,236,234)
+}
+.artificial:hover{
+    background-color: rgb(252, 220, 208)
+}
+.introduction{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 93%;
+    display: inline-block;
+    margin: 7px;
+    background-color: rgba(199,219,208);
+}
+.introduction:hover{
+    background-color: rgb(226, 245, 235);
+}
+.bash{
+     height: 110px;
+    border: 0.1px solid rgba(150,212,211);
+    width: 93%;
+    display: inline-block;
+    margin: 7px;
+    background-color: rgba(150,212,211);
+}
+.bash:hover{
+    background-color: rgb(180, 228, 228);
+}
+.loginsignup{
+    height: 700px;
+    border: 0.1px solid green;
+    background-color: rgb(217, 237, 225);
+}
+.codeeditor{
+    height: 900px;
+    border: 0.1px solid green;
+    background-color: rgb(40, 42, 54);
+}
+.w3schspaces{
+     height: 700px;
+    border: 0.1px solid green;
+    background-color: rgb(217, 237, 225);
+}
+.w3spacesstyle{
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 60px;
+}
+.btnw3spaces{
+    height: 50px; 
+    width:70%;
+    border-radius: 50px;
+    font-family: sans-serif;
+    color: white;
+    background-color: rgb(4, 169, 109);
+    border: solid rgb(4, 169, 109);
+    font-size: 17px;
+}
+.btnw3spaces:hover{
+    background-color: rgb(0, 118, 77);
+    border:rgb(0, 118, 77) ;
+}
+.tryfontendbtn{
+    height: 40px;
+     width:60%;
+     border-radius: 6px;
+     font-family: sans-serif;
+     color: white;
+     background-color: rgb(4, 169, 109);
+     border: solid rgb(4, 169, 109);
+    font-size: 17px;
+    margin-left: 65px;
+}
+.tryfontendbtn:hover{
+    background-color:rgb(0, 118, 77)  ;
+    border: rgb(0, 118, 77) ;
+}
+.trybackendbtn{
+    height: 40px;
+    width:60%;
+    border-radius: 6px;
+    font-family: sans-serif;
+    color: black;
+    background-color: rgb(255, 244, 164);
+    border: solid rgb(255, 244, 164);
+    font-size: 17px;
+    margin-left: 65px;
+}
+.trybackendbtn:hover{
+    background-color: rgb(244, 230, 126);
+    border:  rgb(244, 230, 126);
+}
+.signupbtn{
+    height: 50px;
+    width:70%;
+    border-radius: 50px;
+    font-family: sans-serif;
+    color: white;
+    background-color: rgb(4, 169, 109);
+    border: solid rgb(4, 169, 109);
+     font-size: 17px;
+}
+.signupbtn:hover{
+    background-color:rgb(50, 172, 127) ;
+}
+.becomepluescont{
+     height: 900px;
+     width: 100%;
+    border: 0.1px solid rgb(40, 42, 54);
+    background-color: rgb(40, 42, 54);
+    color: white;
+}
+.becomestyle{
+    padding-left:25px;
+    font-family: sans-serif;
+    font-size: 18px;
+}
+.fortechcont{
+    height: 900px;
+    border: 0.1px solid rgb(40, 42, 54);
+    background-color: white;
+    width: 100%;
+}
+.forteacher{
+     height: 600px;
+    border: 0.1px solid  rgb(40, 42, 54);
+    background-color: rgb(40, 42, 54);
+    width: 100%;
+    float: left;
+}
+.forteacherhit{
+    font-family: sans-serif;
+    font-size: 18px;
+    padding-left: 50px;
+}
+.teacherimg{
+    height: 600px;
+    border: 0.1px solid  rgb(40, 42, 54);
+     background-color: rgb(40, 42, 54);
+    width: 100%;
+}
+.imgteacher{
+    width: 100%;
+}
+.colorpicker{
+    height: 450px;
+    border: 0.1px solid rgb(244, 236, 234);
+    background-color: rgb(244, 236, 234);
+    width: 100%;
+}
+.codegame{
+    height: 530px;
+    border: 0.1px solid rgb(150, 212, 211);
+    background-color: rgb(150, 212, 211);
+}
+.exerciesquizcont{
+    height: 800px;
+    border: 0.1px solid red;
+    background-color: rgb(40, 42, 54);
+}
+.exercies{
+    height: 190px;
+    border: 0.1px solid rgba(4, 166, 107);
+    width: 90%;
+    float: left;
+    background-color: rgb(4, 166, 107);
+    margin: 35px;
+    margin-left: 15px;
+}
+.exercies:hover{
+    background-color: rgb(50, 172, 127);
+}
+.quiz{
+    height: 190px;
+    border: 0.1px solid rgb(249, 237, 161);
+    width: 90%;
+    float: left;
+    background-color:rgb(249, 237, 161);
+    margin: 35px;
+    margin-left: 15px;
+}
+.quiz:hover{
+    background-color:rgb(255, 246, 190) ;
+}
+.webtemplates{
+     height: 600px;
+    border: 0.1px solid rgb(150, 212, 211);
+    background-color: rgb(150, 212, 211);
+}
+.webimg{
+    width: 95%;
+}
+.kickartcont{
+    height: 800px;
+    border: 0.1px solid rgba(40,42,54);
+    background-color: rgba(40, 42, 54);
+}
+.kickstartstyle{
+    padding-left: 20px;
+    margin: 60px;
+    font-size: 50px;
+    font-family: sans-serif;
+    color: rgb(253, 192, 199);
+}
+.kitcartgetcert{
+     font-family: sans-serif;
+     margin: 60px;
+     font-size: 50px;
+     padding-left: 20px;
+     color: rgb(253, 192, 199);
+}
+.howtosectioncont{
+    height: 700px;
+    border: 0.1px solid white;
+}
+.howtosection{
+    height: 250px;
+    border: 0.1px solid white;
+}
+.tv{
+    height: 200px;
+    border: 0.1px solid rgba(241,241,241);
+    width: 100%;
+    background-color: rgba(241,241,241);
+}
+.tvhead{
+    height: 20px;
+    border: 0.1px solid rgba(241,241,241);
+    width: 97%;
+    margin: 5px;
+    background-color:rgba(241,241,241);
+}
+.tvheadimg{
+height: auto;
+width: 90%;
+}
+.imgtvcenter{
+    height: 180px;
+    width: 95%;
+}
+.tvcenter{
+    height: 180px;
+    border: 1px solid rgba(241,241,241);
+    background-color: rgba(241,241,241);
+    width: 96%;
+    margin: 5px;
+}
+.tvstick{
+    height: 80px;
+    border: 0.1px solid rgb(40, 42, 54);
+    background-color: rgb(40, 42, 54);
+    width: 50px;
+}
+.tvbutton{
+    height: 50px; 
+    width:70%;
+    border-radius: 20px;
+    font-family: sans-serif;
+    color: white;
+    background-color: rgb(40, 42, 54);
+    border: solid rgb(40, 42, 54);
+    font-size: 17px;
+}
+.forteacherbtn{
+     height: 50px;
+      width:60%;
+      border-radius: 50px;
+      font-family: sans-serif;
+      color: white;
+      background-color: rgb(4, 169, 109);
+      border: solid rgb(4, 169, 109);
+     font-size: 17px;
+}
+.becomeplusbtn{
+     height: 50px;
+      width:50%;
+      border-radius: 50px;
+      font-family: sans-serif;
+      color: white;
+      background-color: rgb(4, 169, 109);
+      border: solid rgb(4, 169, 109);
+     font-size: 17px;
+}
+.becomeplusbtn:hover{
+    background-color: rgb(2, 98, 63);
+    border: rgb(2, 98, 63);
+}
+.forteacherbtn:hover{
+    border: rgb(2, 98, 63);
+    background-color:rgb(2, 98, 63) ;
+}
+.btnkickstart{
+    height: 50px;
+     width:70%;
+     border-radius: 50px;
+     font-family: sans-serif;
+     color: white;
+     background-color: rgb(4, 169, 109);
+     border: solid rgb(4, 169, 109);
+     font-size: 17px;
+     margin-left: 50px;
+}
+.btnbrowsetemplate{
+    height: 50px;
+     width:55%;
+     border-radius: 20px;
+     font-family: sans-serif;
+     color: white;
+     background-color: rgb(40, 42, 54);
+     border: solid rgb(40, 42, 54);
+     font-size: 17px;
+}
+.playgamebtn{
+    height: 50px;
+     width:55%;
+     border-radius: 50px;
+     font-family: sans-serif;
+     color: white;
+     background-color: rgb(40, 42, 54);
+     border: solid rgb(40, 42, 54);
+     font-size: 17px;
+}
+.playgamebtn:hover{
+    background-color: black;
+}
+.btnbrowsetemplate:hover{
+    background-color: black;
+}
+.btnkickstart:hover{
+    background-color: rgb(26, 197, 134);
+}
+.tvbutton:hover{
+    background-color:rgb(4, 166, 107) ;
+}
+.contactcont{
+    height: 1600px;
+    border: 0.1px solid rgba(40, 42, 54);
+    background-color: rgba(40, 42, 54);
+}
+.contmenu{
+    height: 300px;
+    border: 0.1px solid rgba(40, 42, 54);
+    width: 100%;
+    text-align: center;
+    background-color: rgba(40, 42, 54);
+    margin-top: 50px;
+}
+.w3endlogo{
+    width: 10%;
+    text-align: center;
+    height: 50px;
+}
+.abouthead{
+    font-family: sans-serif;
+    color: rgba(254,240,151);
+    text-decoration: none;
+}
+.abouthead:hover{
+    text-decoration: underline;
+}
+.toptutorial{
+    height: 300px;
+    border: 0.1px solid rgba(40, 42, 54);
+    width: 99%;
+    float: left;
+    text-align: center;
+        background-color: rgba(40, 42, 54);
+}
+.topreference{
+     height: 300px;
+    border: 0.1px solid rgba(40, 42, 54);
+    width: 99%;
+    float: left;
+    text-align: center;
+        background-color: rgba(40, 42, 54);
+}
+.topexample{
+     height: 300px;
+    border: 0.1px solid rgba(40, 42, 54);
+    width: 99%;
+    float: left;
+    text-align: center;
+        background-color: rgba(40, 42, 54);
+}
+.getcerticate{
+     height: 300px;
+    border: 0.1px solid rgba(40, 42, 54);
+    width: 99%;
+    float: left;
+    text-align: center;
+    background-color: rgba(40, 42, 54);
+}
+.toptua{
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 12px;
+}
+.toptua:hover{
+    color: rgb(202, 212, 100);
+}
+.aboutus{
+    height: 130px;
+    border: 0.1 solid rgba(40, 42, 54);
+    background-color: rgb(40,42,54);
+    text-align: center;
+    color: white;
+    width: 100%;
+    padding:0px;
+}
+.abouttext{
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    width: 100%;
+    font-size: 10px;
+}
+.abouttext:hover{
+    color: rgb(203, 211, 110);
+    text-align: center;
+}
+.abouticon{
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+.abouticon:hover{
+    color:rgb(203, 211, 110);
+}
+.terms{
+    color: white;
+}
+.terms:hover{
+    color: rgb(203, 211, 110);
+}
+.aboutpara{
+     text-align: center;
+    font-family: sans-serif;
+    font-size: 12px;
+
+}
+.codeerroingimg{
+    width:90%;
+}
+
+
+@media (min-width:500px){
+.menubar{
+    display: none;
+}
+.menuitem{
+    display: none;
+}
+.fixednav{
+    height: 100px;
+    width: 100%;
+    border: 1px solid white;
+    background-color: white;
+    display: none;
+}
+.navfixedlap{
+    height: 100px;
+    top: 0px;
+    width: 100%;
+    position: fixed;
+    background-color: white;
+}
+.mainnav{
+    height: 60px;
+    width: 100%;
+    height: 50px;
+    position: fixed;
+}
+.navimg{
+    display: none;
+}
+.imgdiv{
+    height: 50px;
+    width: 5%;
+    float: left;
+}
+.navimg2{
+    width: 100%;
+    display: block;
+}
+.navbar1{
+    height: 50px;
+    float: left;
+    width: 50%;
+    border: 0.1px;
+    justify-content: space-between;
+    padding-left: 0px;
+    background-color: white;
+}
+.nav1{
+    height: 30px;
+    color: black;
+    display: inline-block;
+    justify-content: space-evenly;
+    padding: 10px;
+    font-family: sans-serif;
+    text-decoration: none;
+    background-color: white;   
+}
+.navbar1in1{
+    height: 55px;
+    float: right;
+    width: 40%;
+    border: 0.1px;
+    text-align: center;
+    background-color: white;
+}
+.navbar1in1 .nav1:hover{
+    background-color: rgb(207, 207, 207);
+}
+.searchicon{
+    display: none;
+}
+.searchitem{
+    display: none;
+}
+
+.navimg{
+    height: 40px;
+    float: left;
+    width: 50px;
+}
+
+.nav1:hover{
+    background-color: rgb(72, 237, 72);
+}
+.navbar2{
+    height: 60px;
+    background-color: rgb(55, 55, 55);
+    width: 100%;
+    overflow: auto;
+  white-space: nowrap;
+
+}
+.navitem2{
+    display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+}
+.navitem2:hover{
+    background-color: rgb(219, 217, 217);
+}
+.btn1{
+color: white;
+}
+.signfstbtn{
+    background-color: rgb(4, 169, 109);
+    border: rgb(4, 169, 109);
+    height: 30px;
+    border-radius: 28px;
+    width: 80px;
+    color: white;
+    font-family: sans-serif;
+}
+
+.first{
+    margin-top: 95px;
+    height: 490px;
+    border: 0px solid rgb(55, 55, 55);
+    background-color: rgb(55, 55, 55);
+    width: 100%;
+
+}
+.secondmain{
+    height: 520px;
+    border: 1px solid lightcyan;
+    background-color: lightcyan;
+
+}
+.tryyourselfbtn{
+     border-radius: 40px;
+     height: 50px;
+     width: 50%;
+     background-color:rgb(4, 169, 109) ;
+     border: rgb(4, 169, 109) ;
+     color: white;
+     font-family: sans-serif;
+     font-size: 18px;
+}
+.tryyourselfbtn:hover{
+    background-color:rgb(4, 131, 84) ;
+}
+.btnvideotut{
+    background-color: rgb(252, 252, 97);
+    border: rgb(252, 252, 97);
+    color: black;
+    border-radius: 20px;
+    height: 40px;
+    width: 25%;
+    font-family: sans-serif;
+}
+.btnvideotut:hover{
+    background-color: rgb(225, 225, 35);
+}
+.learnbrn{
+    background-color: rgb(4, 169, 109);
+    border: rgb(4, 169, 109);
+    color: white;
+    border-radius: 20px;
+    height: 40px;
+    width: 25%;
+    font-family: sans-serif;
+}
+.learnbrn:hover{
+     background-color: rgb(4, 131, 84);
+}
+.referencebtn{
+    background-color: rgb(40, 42, 54);
+    border: rgba(40,42,54);
+    color: white;
+    border-radius: 20px;
+    height: 40px;
+    width: 25%;
+    font-family: sans-serif;
+}
+.referencebtn:hover{
+    background-color: rgb(1, 1, 2);
+}
+.learnboxbtn{
+    background-color: rgb(40, 42, 54);
+    border: rgb(40, 42, 54);
+    color: white;
+    font-family: sans-serif;
+    height: 35px;
+    border-radius: 25px;
+    width: 150px;
+}
+.learnboxbtn:hover{
+    background-color: rgb(1, 1, 2);
+}
+.jsreference{
+    background-color: rgb(255, 255, 255);
+    border: rgb(255, 255, 255);
+    color: black;
+    border-radius: 20px;
+    height: 40px;
+    width: 25%;
+    font-family: sans-serif;
+}
+.jsreference:hover{
+    background-color: rgb(215, 210, 210);
+}
+.getcerifiedbtn{
+     background-color: rgb(255, 192, 200);
+     color: black;
+     border: rgb(255, 192, 200);
+     border-radius: 20px;
+     height: 40px;
+     width: 25%;
+     font-family: sans-serif;
+}
+.getcerifiedbtn:hover{
+    background-color: rgb(247, 160, 171);
+}
+.second1{
+    height: 500px;
+    border: 1px solid lightcyan;
+    width: 48%;
+    float: left;
+    text-align: center;
+    font-family: sans-serif;
+    background-color: lightcyan;
+
+}
+.html{
+    font-size: 70px;
+}
+h5{
+    font-size: 19px;
+}
+.second2{
+    height: 450px;
+    border: 1px solid lightcyan;
+    width: 30%;
+    display: block;
+    float: left;
+    border-radius: 10px;
+    background-color: lightcyan;
+    margin-top: 20px;
+
+}
+.second21{
+    height: 400px;
+    border: 1px solid lightcyan;
+    width: 95%;
+    display: block;
+    border-radius: 10px;
+    margin: 10px;
+    background-color: rgb(244, 238, 238);
+
+}
+.box1{
+    height: 50px;
+    border: 1px solid rgb(244, 238, 238);
+    width: 96%;
+    margin-top: 5px;
+    background-color: rgb(244, 238, 238);
+    border-radius: 3px;
+    padding: 5px;
+    padding-left: 10px;
+}
+.box2{
+    height: 250px;
+    border: 1px solid white;
+    width: 98%;
+    display: block;
+    margin: 5px;
+    border-radius: 3px;
+    background-color: white;
+    box-shadow: 5px 0px 0px inset rgb(1, 92, 1);
+}
+.box3{
+    height: 50px;
+    border: 1px solid rgb(244, 238, 238) ;
+    width: 98%;
+    margin-left: 5px;
+    background-color: rgb(244, 238, 238);
+    border-radius: 3px;
+
+}
+.thirdmain{
+    height: 520px;
+    border: 1px solid khaki;
+    background-color: khaki;
+
+}
+.third1{
+    height: 500px;
+    border: 1px solid khaki;
+    width: 48%;
+    float: left;
+    text-align: center;
+    font-family: sans-serif;
+    background-color: khaki;
+
+}
+.CSS{
+    font-size: 70px;
+}
+h5{
+    font-size: 19px;
+}
+.third2{
+    height: 400px;
+    border: 1px solid khaki;
+    width: 30%;
+    float: left;
+    display: block;
+    border-radius: 10px;
+    background-color: khaki;
+    margin-top: 20px;
+
+}
+.third21{
+    height: 400px;
+    border: 1px solid lightcyan;
+    width: 95%;
+    display: block;
+    border-radius: 10px;
+    margin: 10px;
+    background-color: rgb(244, 238, 238);
+
+}
+.box31{
+    height: 50px;
+    border: 1px solid rgb(244, 238, 238);
+    width: 96%;
+    margin-top: 1px;
+    background-color: rgb(244, 238, 238);
+    border-radius: 3px;
+    padding: 5px;
+    padding-left: 10px;
+}
+.box32{
+    height: 250px;
+    border: 1px solid white;
+    width: 98%;
+    margin: 5px;
+    border-radius: 3px;
+    background-color: white;
+    box-shadow: 5px 0px 0px inset rgb(1, 92, 1);
+}
+.box33{
+    height: 50px;
+    border: 1px solid rgb(244, 238, 238) ;
+    width: 98%;
+    margin-left: 5px;
+    background-color: rgb(244, 238, 238);
+    border-radius: 3px;
+}
+
+.javascrpitmain{
+    height: 520px;
+    border: 1px solid rgb(56, 56, 56);
+    background-color: rgb(56, 56, 56);
+
+}
+.js1{
+    height: 500px;
+    border: 1px solid rgb(56, 56, 56);
+    width: 48%;
+    float: left;
+    text-align: center;
+    font-family: sans-serif;
+    background-color:rgb(56, 56, 56);
+
+}
+.JAVAScrpit{
+    font-size: 70px;
+    color: white;
+}
+h5{
+    font-size: 19px;
+    color: white;
+}
+.js2{
+    height: 500px;
+    border: 1px solid rgb(56, 56, 56);
+    width: 30%;
+    float: left;
+    display: block;
+    border-radius: 10px;
+    background-color: rgb(56, 56, 56);
+    margin-top: 20px;
+
+}
+.js21{
+    height: 420px;
+    border: 1px solid lightcyan;
+    width: 95%;
+    display: block;
+    border-radius: 10px;
+    margin: 10px;
+    background-color: rgb(244, 238, 238);
+
+}
+.jsbox1{
+    height: 80px;
+    border: 1px solid rgb(244, 238, 238);
+    width: 96%;
+    margin-top: 5px;
+    background-color: rgb(244, 238, 238);
+    border-radius: 3px;
+    padding: 5px;
+    padding-left: 10px;
+}
+.jsbox2{
+    height: 250px;
+    border: 1px solid white;
+    width: 98%;
+    margin: 5px;
+    border-radius: 3px;
+    background-color: white;
+    box-shadow: 5px 0px 0px inset rgb(1, 92, 1);
+}
+.jsbox3{
+    height: 50px;
+    border: 1px solid rgb(244, 238, 238) ;
+    width: 98%;
+    margin-left: 5px;
+    background-color: rgb(250, 245, 245);
+    border-radius: 3px;
+
+}
+.pythonmain{
+    height: 520px;
+    border: 1px solid rgb(244, 236, 234);
+    background-color: rgb(244, 236, 234);
+
+}
+.python1{
+    height: 500px;
+    border: 1px solid rgb(244, 236, 234);
+    width: 48%;
+    float: left;
+    text-align: center;
+    font-family: sans-serif;
+    background-color:rgb(244, 236, 234);
+
+}
+.python{
+    font-size: 70px;
+    color: black;
+}
+h5{
+    font-size: 19px;
+    color: black;
+}
+.python2{
+    height: 410px;
+    border: 1px solid rgb(232, 233, 235);
+    width: 30%;
+    border-radius: 10px;
+    float: left;
+    display: block;
+    background-color: rgb(232, 233, 235);
+    margin-top: 20px;
+
+}
+.python21{
+    height: 370px;
+    border: 10px solid rgb(232, 233, 235);
+    width: 95%;
+    border-radius: 10px;
+    margin: 10px;
+    background-color: rgb(232, 233, 235);
+    display: block;
+
+}
+.pythonbox1{
+    height: 50px;
+    border: 1px solid rgb(232, 233, 235);
+    width: 96%;
+    margin-top: 5px;
+    background-color:rgb(232, 233, 235);
+    border-radius: 3px;
+    padding: 5px;
+    padding-left: 10px;
+}
+.pythonbox2{
+    height: 250px;
+    border: 1px solid white;
+    width: 90%;
+    margin: 10px;
+    border-radius: 3px;
+    background-color: white;
+    box-shadow: 5px 0px 0px inset rgb(1, 92, 1);
+}
+.pythonbox3{
+    height: 50px;
+    border: 1px solid rgb(232, 233, 235) ;
+    width: 98%;
+    margin-left: 5px;
+    background-color: rgb(232, 233, 235);
+    border-radius: 3px;
+
+}
+.sqlmain{
+    height: 520px;
+    border: 1px solid skyblue;
+    background-color: skyblue;
+
+}
+.sql1{
+    height: 500px;
+    border: 1px solid skyblue;
+    width: 48%;
+    float: left;
+    text-align: center;
+    font-family: sans-serif;
+    background-color:skyblue;
+
+}
+.sql{
+    font-size: 70px;
+    color: black;
+}
+h5{
+    font-size: 19px;
+    color: black;
+}
+.sql2{
+    height: 400px;
+    border: 1px solid skyblue;
+    width: 30%;
+    float: left;
+    border-radius: 10px;
+    margin-top: 50px;
+    background-color: skyblue;
+    margin-top: 20px;
+    display: block;
+
+}
+.sql21{
+    height: 350px;
+    border: 1px solid rgb(232, 233, 235);
+    width: 95%;
+    border-radius: 10px;
+    margin-top: 50px;
+    margin: 10px;
+    background-color: rgb(244, 238, 238);
+    display: block;
+
+}
+.sqlbox1{
+    height: 50px;
+    border: 1px solid rgb(244, 238, 238);
+    width: 96%;
+    margin-top: 5px;
+    background-color: rgb(244, 238, 238);
+    border-radius: 3px;
+    padding: 5px;
+    padding-left: 10px;
+}
+.sqlbox2{
+    height: 200px;
+    border: 1px solid white;
+    width: 98%;
+    margin: 5px;
+    border-radius: 3px;
+    background-color: white;
+    box-shadow: 5px 0px 0px inset rgb(1, 92, 1);
+}
+.sqlbox3{
+    height: 50px;
+    border: 1px solid rgb(244, 238, 238) ;
+    width: 98%;
+    margin-left: 5px;
+    background-color: rgb(244, 238, 238);
+    border-radius: 3px;
+
+}
+.mainbox{
+    height: 900px;
+    border: 1px solid rgb(56, 56, 56) ;
+    background-color: rgb(56, 56, 56);
+}
+.php{
+    height: 200px;
+    width: 35%;
+    border: 0.1px solid rgba(255,192,200) ;
+    display: inline-block;
+    margin: 50px;
+    margin-left: 130px;
+    background-color:rgba(255,192,200);
+}
+.jquery{
+    height: 200px;
+    width: 35%;
+    border: 0.1px solid rgba(255,244,164);
+    display: inline-block;
+    margin: 50px;
+    margin-left: 130px;
+    background-color: rgb(255, 244, 164);
+
+}
+.java{
+    height: 200px;
+    width: 35%;
+    border: 0.1px solid rgba(244,236,234);
+    display: inline-block;
+    margin: 50px;
+    margin-left: 130px;
+    background-color: rgba(244,236,234);
+
+}
+.c1{
+    height: 200px;
+    width: 35%;
+    border: 0.1px solid rgba(217,237,225);
+    display: inline-block;
+    margin: 50px;
+    margin-left: 130px;
+    background-color: rgba(217,237,225);
+
+}
+.W3school{
+    height: 200px;
+    width: 35%;
+    border: 0.1px solid rgba(150,212,211);
+    display: inline-block;
+    margin: 50px;
+    margin-left: 130px;
+    background-color: rgba(150,212,211);
+
+
+}
+.bootstrap{
+    height: 200px;
+    width: 35%;
+    border: 0.1px solid rgba(232,233,235);
+    display: inline-block;
+    margin: 50px;
+    margin-left: 130px;
+    background-color: rgba(232,233,235);
+}
+.maincontainer{
+    height: 2400px;
+    border: 0.1px solid rgb(56, 56, 56);
+    background-color:  rgb(56, 56, 56);;
+}
+.ccontainer{
+    height: 130px;
+    border: 0.1px solid rgba(234,177,184);
+    width: 44.9%;
+    display: inline-block;
+    margin: 20px;
+    margin-left: 35px;
+    background-image: linear-gradient(90deg, #ff9a9e 0%, #fad0c4 100%);
+
+}
+.c2container{
+    height: 130px;
+    border: 0.1px solid rgba(234,224,152) ;
+    width: 44.6%;
+    display: inline-block;
+    margin: 20px;
+    margin-left: 50px;
+    background-color: rgba(234,224,152);
+
+}
+.c2container:hover{
+    background-color: rgb(255, 248, 199);
+}
+.c2ccontainer:hover{
+    background-color: rgb(245, 214, 218);
+}
+.c2ccontainer{
+    height: 130px;
+    border: 0.1px solid rgba(234,177,154) ;
+    width: 44.6%;
+    float: left;
+    margin: 20px;
+    margin-left: 50px;
+    background-color: rgb(234, 177, 184);
+
+}
+.container{
+    height: 110px;
+    border: 0.1px;
+    width: 20%;
+    display: inline-block;
+    margin: 35px;
+}
+.numpy{
+     height: 110px;
+    border: 0.1px;
+    width: 20%;
+    display: inline-block;
+    margin: 35px;
+    background-color: rgba(234,224,152);
+}
+.numpy:hover{
+    background-color: rgb(255, 245, 167);
+}
+.scipy{
+    height: 110px;
+    border: 0.1px;
+    width: 20%;
+    display: inline-block;
+    margin: 35px;
+    background-color:rgba(217,237,225);
+}
+.scipy:hover{
+    background-color:rgb(237, 246, 241);
+}
+.asp,.django,.howto,.git,.svg,.nodejs,.xml{
+height: 110px;
+    border: 0.1px;
+    width: 20%;
+    display: inline-block;
+    margin: 35px;
+    background-color:rgba(150,212,211);
+}
+.lightwhite{
+    height: 110px;
+    border: 0.1px;
+    width: 20%;
+    display: inline-block;
+    margin: 35px;
+    background-color: rgba(244,236,234);
+}
+.lightwhite:hover{
+     background-color: rgb(229, 224, 222);
+}
+.lightyellow{
+     height: 110px;
+    border: 0.1px;
+    width: 20%;
+    display: inline-block;
+    margin: 35px;
+    background-color: rgba(234,224,152);
+}
+.lightyellow:hover{
+    background-color: rgb(252, 245, 193);
+}
+.rosecolorcont{
+    height: 110px;
+    border: 0.1px;
+    width: 20%;
+    display: inline-block;
+    margin: 35px;
+    background-color: rgb(234, 177, 184);   
+}
+.rosecolorcont:hover{
+    background-color: rgb(251, 216, 220);
+}
+.lightsky{
+height: 110px;
+    border: 0.1px;
+    width: 20%;
+    display: inline-block;
+    margin: 35px;
+    background-color:rgba(199,219,208); 
+}
+.lightsky:hover{
+    background-color: rgb(223, 236, 229);
+}
+.asp:hover{
+ background-color:rgb(175, 220, 219);
+}
+.django:hover{
+    background-color:rgb(175, 220, 219); 
+}
+.howto:hover{
+    background-color:rgb(175, 220, 219);
+}
+.git:hover{
+    background-color:rgb(175, 220, 219);
+}
+.svg:hover{
+    background-color:rgb(175, 220, 219);
+}
+.nodejs:hover{
+    background-color:rgb(175, 220, 219);
+}
+.xml:hover{
+    background-color:rgb(175, 220, 219);
+}
+.angular{
+    height: 110px;
+    border: 0.1px;
+    width: 20%;
+    display: inline-block;
+    margin: 35px;
+    background-color:rgb(234, 177, 184) ;
+}
+.angular:hover{
+    background-color:rgb(245, 219, 222) ;
+}
+.exdsaml6contain{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 44.6%;
+    display: inline-block;
+    margin: 20px;
+    margin-left: 45px;
+
+}
+.excel{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 44.6%;
+    display: inline-block;
+    margin: 20px;
+    margin-left: 45px;
+    background-color: rgba(150,212,211);
+}
+.excel:hover{
+    background-color: rgb(207, 234, 234);
+}
+.dsa{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 44.6%;
+    display: inline-block;
+    margin: 20px;
+    margin-left: 45px;
+    background-color: rgba(234,224,152);
+}
+.dsa:hover{
+    background-color: rgb(252, 245, 193);
+}
+.machinelearning{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 44.6%;
+    display: inline-block;
+    margin: 20px;
+    margin-left: 45px;
+    background-color: rgb(234, 177, 184);
+}
+.machinelearning:hover{
+    background-color: rgb(249, 215, 218);
+}
+.artificial{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 44.6%;
+    display: inline-block;
+    margin: 20px;
+    margin-left: 45px;
+    background-color: rgba(244,236,234)
+}
+.artificial:hover{
+    background-color: rgb(252, 220, 208)
+}
+.introduction{
+    height: 110px;
+    border: 0.1px solid black;
+    width: 44.6%;
+    display: inline-block;
+    margin: 20px;
+    margin-left: 45px;
+    background-color: rgba(199,219,208);
+}
+.introduction:hover{
+    background-color: rgb(226, 245, 235);
+}
+.bash{
+     height: 110px;
+    border: 0.1px solid rgba(150,212,211);
+    width: 44.6%;
+    display: inline-block;
+    margin: 20px;
+    margin-left: 45px;
+    background-color: rgba(150,212,211);
+}
+.bash:hover{
+    background-color: rgb(180, 228, 228);
+}
+.loginsignup{
+    height: 1100px;
+    border: 0.1px rgba(217,237,225);
+    background-color: rgb(217, 237, 225);
+    width: 100%;
+}
+.codeeditor{
+    height: 750px;
+    background-color: rgb(40, 42, 54);
+}
+.w3schspaces{
+     height: 1100px;
+    border: 0.1px solid rgb(217, 237, 225);
+    background-color: rgb(217, 237, 225);
+}
+.codeerroingimg{
+    width:80%;
+}
+.btnw3spaces{
+    height: 50px; 
+    width:20%;
+    border-radius: 50px;
+    font-family: sans-serif;
+    color: white;
+    background-color: rgb(4, 169, 109);
+    border: solid rgb(4, 169, 109);
+    font-size: 17px;
+}
+.btnw3spaces:hover{
+    background-color: rgb(0, 118, 77);
+    border:rgb(0, 118, 77) ;
+}
+.tryfontendbtn{
+    height: 40px;
+     width:20%;
+     border-radius: 6px;
+     font-family: sans-serif;
+     color: white;
+     background-color: rgb(4, 169, 109);
+     border: solid rgb(4, 169, 109);
+    font-size: 17px;
+    margin-left: 275px;
+}
+.tryfontendbtn:hover{
+    background-color:rgb(0, 118, 77)  ;
+    border: rgb(0, 118, 77) ;
+}
+.trybackendbtn{
+    height: 40px;
+    width:25%;
+    border-radius: 6px;
+    font-family: sans-serif;
+    color: black;
+    background-color: rgb(255, 244, 164);
+    border: solid rgb(255, 244, 164);
+    font-size: 17px;
+    margin-left: 275px;
+}
+.trybackendbtn:hover{
+    background-color: rgb(244, 230, 126);
+    border:  rgb(244, 230, 126);
+}
+.w3schspaces{
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 80px;
+}
+.signupbtn{
+    height: 50px;
+    width:40%;
+    border-radius: 50px;
+    font-family: sans-serif;
+    color: white;
+    background-color: rgb(4, 169, 109);
+    border: solid rgb(4, 169, 109);
+     font-size: 17px;
+}
+.signupbtn:hover{
+    background-color:rgb(50, 172, 127) ;
+}
+.becomepluescont{
+     height: 670px;
+    border: 0.1px solid rgb(40, 42, 54);
+    background-color: rgb(40, 42, 54);
+    color: white;
+}
+.becomestyle{
+    padding-left:600px;
+    font-family: sans-serif;
+    font-size: 18px;
+}
+.fortechcont{
+    height: 600px;
+    border: 0.1px solid rgb(40, 42, 54);
+    background-color: rgb(40, 42, 54);
+}
+.forteacher{
+     height: 600px;
+    border: 0.1px solid  rgb(40, 42, 54);
+    background-color: rgb(40, 42, 54);
+    width: 49%;
+    float: left;
+}
+.forteacherhit{
+    font-family: sans-serif;
+    font-size: 18px;
+    padding-left: 250px;
+}
+.teacherimg{
+    height: 600px;
+    border: 0.1px solid  rgb(40, 42, 54);
+     background-color: rgb(40, 42, 54);
+    width: 40%;
+    float: left;
+}
+.colorpicker{
+    height: 450px;
+    border: 0.1px solid rgb(244, 236, 234);
+    background-color: rgb(244, 236, 234);
+}
+.codegame{
+    height: 530px;
+    border: 0.1px solid rgb(150, 212, 211);
+    background-color: rgb(150, 212, 211);
+}
+.exerciesquizcont{
+    height: 500px;
+    border: 0.1px solid red;
+    background-color: rgb(40, 42, 54);
+}
+.exercies{
+    height: 190px;
+    border: 0.1px solid rgba(4, 166, 107);
+    width: 40%;
+    float: left;
+    background-color: rgb(4, 166, 107);
+    margin: 35px;
+    margin-left: 88px;
+}
+.exercies:hover{
+    background-color: rgb(50, 172, 127);
+}
+.quiz{
+    height: 190px;
+    border: 0.1px solid rgb(249, 237, 161);
+    width: 40%;
+    float: left;
+    background-color:rgb(249, 237, 161);
+    margin: 35px;
+    margin-left: 88px;
+}
+.quiz:hover{
+    background-color:rgb(255, 246, 190) ;
+}
+.webtemplates{
+     height: 680px;
+    border: 0.1px solid rgb(150, 212, 211);
+    background-color: rgb(150, 212, 211);
+}
+.webimg{
+    width: 50%;
+}
+.kickartcont{
+    height: 500px;
+    border: 0.1px solid red;
+    background-color: rgba(40, 42, 54);
+}
+.kickstartstyle{
+    padding-left: 130px;
+    margin-top: 70px;
+    font-size: 50px;
+    font-family: sans-serif;
+}
+.kitcartgetcert{
+     margin-top: 70px;
+     font-family: sans-serif;
+     font-size: 50px;
+     padding-left: 130px;
+}
+.howtosectioncont{
+    height: 850px;
+    border: 0.1px solid blue;
+}
+.howtosection{
+    height: 250px;
+    border: 0.1px solid white;
+}
+.tv{
+    height: 370px;
+    border: 0.1px solid rgba(241,241,241);
+    width: 60%;
+    background-color: rgba(241,241,241);
+}
+.tvhead{
+    height: 60px;
+    border: 0.1px solid rgba(241,241,241);
+    width: 97%;
+    margin: 5px;
+    background-color:rgba(241,241,241);
+}
+.tvheadimg{
+height: 60px;
+width: 100%;
+}
+.imgtvcenter{
+    height: 280px;
+}
+.tvcenter{
+    height: 280px;
+    border: 1px solid rgba(241,241,241);
+    background-color: rgba(241,241,241);
+    width: 96%;
+    margin: 5px;
+}
+.tvstick{
+    height: 80px;
+    border: 0.1px solid rgb(40, 42, 54);
+    background-color: rgb(40, 42, 54);
+    width: 50px;
+}
+.tvbutton{
+    height: 60px; 
+    width:30%;
+    border-radius: 20px;
+    font-family: sans-serif;
+    color: white;
+    background-color: rgb(40, 42, 54);
+    border: solid rgb(40, 42, 54);
+    font-size: 17px;
+}
+.forteacherbtn{
+     height: 50px;
+      width:35%;
+      border-radius: 50px;
+      font-family: sans-serif;
+      color: white;
+      background-color: rgb(4, 169, 109);
+      border: solid rgb(4, 169, 109);
+     font-size: 17px;
+}
+.becomeplusbtn{
+     height: 50px;
+      width:20%;
+      border-radius: 50px;
+      font-family: sans-serif;
+      color: white;
+      background-color: rgb(4, 169, 109);
+      border: solid rgb(4, 169, 109);
+     font-size: 17px;
+}
+.becomeplusbtn:hover{
+    background-color: rgb(2, 98, 63);
+    border: rgb(2, 98, 63);
+}
+.forteacherbtn:hover{
+    border: rgb(2, 98, 63);
+    background-color:rgb(2, 98, 63) ;
+}
+.btnkickstart{
+    height: 50px;
+     width:15%;
+     border-radius: 50px;
+     font-family: sans-serif;
+     color: white;
+     background-color: rgb(4, 169, 109);
+     border: solid rgb(4, 169, 109);
+     font-size: 17px;
+     margin-left: 130px;
+}
+.btnbrowsetemplate{
+    height: 50px;
+     width:45%;
+     border-radius: 20px;
+     font-family: sans-serif;
+     color: white;
+     background-color: rgb(40, 42, 54);
+     border: solid rgb(40, 42, 54);
+     font-size: 17px;
+}
+.playgamebtn{
+    height: 50px;
+     width:15%;
+     border-radius: 50px;
+     font-family: sans-serif;
+     color: white;
+     background-color: rgb(40, 42, 54);
+     border: solid rgb(40, 42, 54);
+     font-size: 17px;
+}
+.playgamebtn:hover{
+    background-color: black;
+}
+.btnbrowsetemplate:hover{
+    background-color: black;
+}
+.btnkickstart:hover{
+    background-color: rgb(26, 197, 134);
+}
+.tvbutton:hover{
+    background-color:rgb(4, 166, 107) ;
+}
+.contactcont{
+    height: 500px;
+    border: 0.1px solid rgba(40, 42, 54);
+    background-color: rgba(40, 42, 54);
+}
+.contmenu{
+    height: 100px;
+    border: 0.1px solid rgba(40, 42, 54);
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(40, 42, 54);
+    margin-top: 80px;
+}
+.w3endlogo{
+    width: 100%;
+    height: 50px;
+}
+.abouthead{
+    font-family: sans-serif;
+    color: rgba(254,240,151);
+    text-decoration: none;
+}
+.abouthead:hover{
+    text-decoration: underline;
+}
+.toptutorial{
+    height: 300px;
+    border: 0.1px solid rgba(40, 42, 54);
+    width: 27%;
+    float: left;
+    text-align: center;
+        background-color: rgba(40, 42, 54);
+}
+.topreference{
+     height: 300px;
+    border: 0.1px solid rgba(40, 42, 54);
+    width: 23%;
+    float: left;
+    text-align: center;
+        background-color: rgba(40, 42, 54);
+}
+.topexample{
+     height: 300px;
+    border: 0.1px solid rgba(40, 42, 54);
+    width: 20%;
+    float: left;
+    text-align: center;
+        background-color: rgba(40, 42, 54);
+}
+.getcerticate{
+     height: 300px;
+    border: 0.1px solid rgba(40, 42, 54);
+    width: 24%;
+    float: left;
+    text-align: center;
+    background-color: rgba(40, 42, 54);
+}
+.toptua{
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 12px;
+}
+.toptua:hover{
+    color: rgb(202, 212, 100);
+}
+.aboutus{
+    height: 120px;
+    border: solid rgba(40, 42, 54);
+    background-color: rgb(40,42,54);
+    text-align: center;
+    padding:5px;
+}
+.abouttext{
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 10px;
+}
+.abouttext:hover{
+    color: rgb(203, 211, 110);
+}
+.abouticon{
+    color: white;
+    text-decoration: none;
+}
+.abouticon:hover{
+    color:rgb(203, 211, 110);
+}
+.terms{
+    color: white;
+}
+.terms:hover{
+    color: rgb(203, 211, 110);
+}
+.aboutpara{
+    text-align: center;
+    font-family: sans-serif;
+    font-size: 10px;
+}
+.fst1{
+    height: 230px;
+    border: 0px solid white;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    border-bottom-right-radius: 10ch;
+    border-bottom-left-radius: 0px;
+    float: left;
+}
+.fst2{
+    height: 194px;
+    border: 1px solid rgba(55,55,55);
+    background-color: rgba(55, 55, 55);
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0ch;
+    border-bottom-left-radius: 0px;
+}
+.fst3{
+    height: 194px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst4{
+    height: 194px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: -528ch;
+    border-bottom-left-radius: 0px;
+}
+.fst5{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 100px;
+}
+.fst6{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 1px;
+    border-bottom-left-radius: 0px;
+}
+.fst7{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+.fst8{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst9{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst10{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst11{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst12{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst13{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst14{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst15{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst16{
+    height: 202px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0.5px;
+}
+.fst17{
+    height: 201px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst18{
+    height: 201px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst19{
+    height: 201px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.fst20{
+    height: 201px;
+    border: 1px solid rgb(55, 55, 55);;
+    background-color: rgb(55, 55, 55);;
+    width: 5%;
+    float: left;
+    border-bottom-right-radius: 50ch;
+    border-bottom-left-radius: 0px;
+}
+}
